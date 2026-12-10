@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مديونير - نزّل اللعبة</title><link rel="stylesheet" href="/style.css">
+<script>
+(function () {
+  var ios = "https://apps.apple.com/jo/app/id6835127774";
+  var android = "https://play.google.com/store/apps/details?id=com.jordanrunner.game";
+  var ua = navigator.userAgent || "";
+  var iPadOS = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+  if (/android/i.test(ua)) { location.replace(android); }
+  else if (/iPhone|iPad|iPod/i.test(ua) || iPadOS) { location.replace(ios); }
+})();
+</script>
+</head>
+<body><main>
+<h1>مديونير</h1>
+<p class="lead">نزّل اللعبة من متجر تلفونك:</p>
+<p><a href="https://apps.apple.com/jo/app/id6835127774">App Store (آيفون)</a></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.jordanrunner.game">Google Play (أندرويد)</a></p>
+<footer>© 2026 Performa Creative</footer>
+</main></body></html>
